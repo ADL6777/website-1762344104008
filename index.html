@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>احمشيستا</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', sans-serif; background: f5f7fa#; }
+        .top-bar { background: #2c3e50; color: white; padding: 0.5rem 2rem; text-align: center; }
+        .navbar-shop { background: white; padding: 1rem 2rem; box-shadow: 0 2px 10px rgba(0,0,0,0.1); display: flex; justify-content: space-between; align-items: center; }
+        .navbar-shop h1 { color: #e74c3c; font-size: 2rem; }
+        .banner-shop { background: linear-gradient(135deg, #e74c3c, #f39c12); color: white; padding: 5rem 2rem; text-align: center; }
+        .banner-shop h2 { font-size: 3.5rem; margin-bottom: 1rem; }
+        .shop-btn { display: inline-block; padding: 1rem 2.5rem; background: white; color: #e74c3c; text-decoration: none; border-radius: 50px; font-weight: bold; }
+        .products { padding: 4rem 2rem; max-width: 1400px; margin: 0 auto; }
+        .products-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 2rem; }
+        .product-card { background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 5px 15px rgba(0,0,0,0.1); transition: transform 0.3s; }
+        .product-card:hover { transform: translateY(-10px); }
+        .product-card img { width: 100%; height: 280px; object-fit: cover; }
+        .product-info { padding: 1.5rem; }
+        .gallery-shop { padding: 4rem 2rem; background: #f8f9fa; }
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem; max-width: 1200px; margin: 0 auto; }
+        .gallery-grid img { width: 100%; height: 250px; object-fit: cover; border-radius: 10px; }
+        .contact-shop { background: #2c3e50; color: white; padding: 4rem 2rem; text-align: center; }
+        .social-shop { display: flex; gap: 1.5rem; justify-content: center; margin-top: 2rem; }
+        .social-shop a { width: 50px; height: 50px; background: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #2c3e50; text-decoration: none; }
+        .whatsapp-shop { position: fixed; bottom: 20px; left: 20px; background: #25D366; color: white; width: 70px; height: 70px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; z-index: 1000; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <div class="top-bar">🎉 توصيل مجاني للطلبات فوق 200 ريال</div>
+    <nav class="navbar-shop"><h1>احمشيستا</h1></nav>
+    <div class="banner-shop">
+        <h2>احمشيستا</h2>
+        <p style="font-size: 1.3rem;">موقع متجر الكتروني تم صنعه من مطور واحد واسمه احمد</p>
+        <a href="https://wa.me/966576531724" class="shop-btn">تسوق الآن</a>
+    </div>
+    <div class="gallery-shop">
+        <h2 style="text-align: center; font-size: 3rem; margin-bottom: 3rem;">معرض المنتجات</h2>
+        <div class="gallery-grid"><div class="gallery-item"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=400" alt="صورة"></div><div class="gallery-item"><img src="https://images.unsplash.com/photo-1556910096-6f5e72db6803?w=400" alt="صورة"></div><div class="gallery-item"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=400" alt="صورة"></div><div class="gallery-item"><img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=400" alt="صورة"></div></div>
+    </div>
+    <div class="contact-shop">
+        <h2 style="font-size: 3rem; margin-bottom: 2rem;">تواصل معنا</h2>
+        <p style="font-size: 1.3rem;">📞 966576531724</p>
+        <div class="social-shop">
+      <a href="#" target="_blank">📘</a>
+      <a href="#" target="_blank">🐦</a>
+      <a href="#" target="_blank">📷</a>
+      <a href="#" target="_blank">💼</a>
+    </div>
+    </div>
+    <a href="https://wa.me/966576531724" class="whatsapp-shop" target="_blank">🛒</a>
+</body>
+</html>
